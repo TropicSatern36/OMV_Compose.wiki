@@ -79,10 +79,10 @@ To enable SWAG:
     ```
 
 **SWAG Configuration:**
-- Use the [SWAG documentation](https://github.com/TropicSatern36/OMV_Compose/wiki/Setup-SWAG) to set up SSL certificates.
+- Use the [SWAG documentation](https://github.com/TropicSatern36/OMV_Compose/wiki/12.-Setup-SWAG) to set up SSL certificates.
 
 **Public Access with Cloudflare Tunnels:**
-- Refer to the [Cloudflare Tunnel documentation](https://github.com/TropicSatern36/OMV_Compose/wiki/Setup-Cloudflare) for external access setup.
+- Refer to the [Cloudflare Tunnel documentation](https://github.com/TropicSatern36/OMV_Compose/wiki/11.-Setup-Cloudflare) for external access setup.
 
 ---
 
